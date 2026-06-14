@@ -27,6 +27,7 @@ import Weather from '../../scenes/weather'
 import Webpage from '../../scenes/webpage'
 import WorldClock from '../../scenes/worldclock'
 import Vulnerability from '../../scenes/vulnerability/'
+import Timeleft from "../../scenes/scene-timeleft"
 
 /**
  * Scene component, which handles the rendering and switching of scenes.
@@ -102,6 +103,9 @@ function Scene(props) {
         break;
       case "vulnerability":
         return (<SwiperSlide key={scene.id}><Vulnerability orientation={props.orientation} url={scene.data.url} /></SwiperSlide>)
+        break;
+      case "timesleft":
+        return (<SwiperSlide key={scene.id}><Timeleft orientation={props.orientation} /></SwiperSlide>)
         break;
       default:
         return null;
