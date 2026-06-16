@@ -186,7 +186,7 @@
     },
     { "id": 22,
       "type": "timesleft",      
-      "duration": 800000
+      "duration": 8000000
     }
    
   ]
