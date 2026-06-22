@@ -185,7 +185,10 @@
       "duration": 10000
     },
     { "id": 22,
-      "type": "timesleft",      
+      "type": "timesleft",
+      "data": {
+        "targetTime": "2026-12-24T00:00:00"
+      },      
       "duration": 8000000
     }
    

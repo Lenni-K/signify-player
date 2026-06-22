@@ -105,7 +105,7 @@ function Scene(props) {
         return (<SwiperSlide key={scene.id}><Vulnerability orientation={props.orientation} url={scene.data.url} /></SwiperSlide>)
         break;
       case "timesleft":
-        return (<SwiperSlide key={scene.id}><Timeleft orientation={props.orientation} /></SwiperSlide>)
+        return (<SwiperSlide key={scene.id}><Timeleft orientation={props.orientation} targetTime={scene.data.targetTime} /></SwiperSlide>)
         break;
       default:
         return null;

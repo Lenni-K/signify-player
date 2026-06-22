@@ -1,68 +1,46 @@
 
-
-.epic-image {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-
-
-}
-
 .text-container {
   padding-top: 10%;
-
 }
 
 .content {
-  text-align: center;
-  align-items: center;
-  width: 75vh;
-  height: 50vh;
+  width: 40%;
   border: 1px solid gray;
   border-radius: 20px;
   padding: 20px;
-  margin: 0 auto;
+  margin: auto;
   background-color: rgba(211, 211, 211, 0.5);
-  font-size: 28px;
-}
-
-
-
-.content h1 {
   color: white;
-  padding-top: 5%;
   font-family: 'Times New Roman', Times, serif;
-}
+  }
 
-.content p {
-  font-size: 50px;
-  padding-top: 2vh;
-}
+
 
 .otsikko {
-  width: 12em;
-  display: flex;
-  justify-content: center;
-  align-items: center;
   margin: auto;
+  width: 40%;
+  height: 4.2vw;
   padding: 1px;
   border-radius: 20px;
   border: 1px solid gray;
   background-color: rgba(220, 220, 220, 0.6);
-  font-size: 35px;
   color: white;
   font-family: Arial, Helvetica, sans-serif;
-  
-}
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
+}
+.otsikko h2 {
+  font-size: 1.9vw;
+}
 
 .settings {
   display: flex;
   flex-direction: column;
   background-color: rgba(200, 200, 200, 0.7);
   border: 1px solid gray;
-  width: 75vh;
+  width: 40vw;
   border-radius: 20px;
   margin: 0 auto;
   margin-top: 2px;
@@ -112,7 +90,10 @@
   display: flex;
   flex-direction: row;
   justify-content: center;
-  align-items: center;
+  font-size: x-large;
+}
+.parent-element h1 {
+  font-size: 4.5vw;
 }
 
 
@@ -126,7 +107,7 @@
 .taustakuva label {
   margin-top: 4px;
   margin-right: 1.5px;
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 500;
   color: white;
 }
@@ -141,24 +122,28 @@
   }
 
 
-  @media (orientation: portrait) {
-    .content {
-      width: initial;
-    }
-    .otsikko {
-      width: initial;
-      font-size: 25px;
-
-    }
-
-    .content h1 {
-      font-size: 45px;
-    }
-
-    .settings {
-      width: initial;
-    }
-
-
+@media (orientation: portrait) {
+  .content {
+    width: initial;
+    
+  }
+  .otsikko h2 {
+    font-size: 6vw;
+  }
+  .otsikko {
+    width: 65%;
+    height: auto;
 
   }
+
+  .content h1 {
+    font-size: 45px;
+  }
+
+  .settings {
+    width: initial;
+  }
+
+
+
+}

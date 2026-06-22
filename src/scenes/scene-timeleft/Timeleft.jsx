@@ -1,6 +1,5 @@
 import Container from "../../components/container/Container"
 import "./Timeleft.css"
-import buh from "./buh.jpg"
 import background from "./background.jpg"
 import arrow from "./arrow.png"
 import arrowleft from "./arrow2.png"
@@ -13,26 +12,21 @@ let num = 0
 function Timeleft(props) {
 
   // Laske aikaa annettuun päivämäärään
-  var countDownDate = new Date("Dec 24, 2026 00:00:00").getTime();
+  var countDownDate = new Date(props.targetTime).getTime();
 
   var x = setInterval(function() {
     var now = new Date().getTime();
     var distance = countDownDate - now;
-
+    
     var days = Math.floor(distance / (1000 * 60 * 60 * 24));
     var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
     var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
     var seconds = Math.floor((distance % (1000 * 60)) / 1000);
 
-    //document.getElementById("testi").innerHTML = days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
     document.getElementById("päivät").innerHTML = days + "d" + "&nbsp;";
     document.getElementById("tuntia").innerHTML = hours + "h" + "&nbsp;";
     document.getElementById("minuuttia").innerHTML = minutes + "m" + "&nbsp;";
     document.getElementById("sekunttia").innerHTML = seconds + "s" + "&nbsp;";    
-    if (distance < 0) {
-      clearInterval(x);
-      document.getElementById("päivät").innerHTML = "0d 0h 0m 0s ";
-    }
   }, 1000);
 
   // Valinta laatikkojen toiminta
@@ -48,7 +42,6 @@ function Timeleft(props) {
 
   
   }
-
   //tautakuvan vaihto
   const [background, setBackground] = useState("/src/scenes/scene-timeleft/background.jpg");
 
@@ -104,11 +97,11 @@ function Timeleft(props) {
         height: "100%",
       }}
       >
-        <div className="epic-image">
+        <div className="main">
           <div className="text-container">
             <div className="content">
               <div className="otsikko">
-                <h2>Aikaa jouluun</h2>
+                <h2>Aikaa jäljellä</h2>
               </div>
               <div className="parent-element">
                   <h1 id="päivät"></h1>
